@@ -1,0 +1,88 @@
+/* General Styling */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header & Image Overlays */
+.profile-main-area {
+    position: relative;
+    width: 100%;
+    height: 75vh;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.header-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.6; /* Darkens image so text is readable */
+    transition: transform 0.5s ease;
+}
+
+.profile-main-area:hover .header-img {
+    transform: scale(1.02);
+}
+
+.profile-text-overlay {
+    position: absolute;
+    bottom: 15%;
+    left: 8%;
+    text-align: left;
+    z-index: 2;
+}
+
+.profile-text-overlay h1 {
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.9);
+}
+
+.profile-text-overlay p {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+/* Navigation */
+.navbar {
+    border-bottom: 2px solid #2c2c2c;
+}
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+/* Sections */
+.section-padding {
+    padding-top: 80px; /* Accounts for fixed navbar when scrolling */
+    margin-top: -80px; 
+}
+
+/* Carousel Adjustments */
+.carousel-inner img {
+    height: 500px;
+    object-fit: contain; /* Prevents image cutting */
+    background-color: #1a1a1a;
+}
+
+/* Form Styling Focus */
+.form-control:focus {
+    background-color: #1a1a1a;
+    color: white;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Dynamic Animation Class for JS */
+.highlight-section {
+    animation: flash 1s ease-in-out;
+}
+
+@keyframes flash {
+    0% { background-color: transparent; }
+    50% { background-color: rgba(13, 110, 253, 0.2); }
+    100% { background-color: transparent; }
+}

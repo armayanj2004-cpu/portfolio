@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jimboy Armayan | E-Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-dark text-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#home">Jimboy Armayan</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="container-fluid p-0 position-relative">
+        <div class="profile-main-area">
+            <img src="images/jimboy2.jpg" class="img-fluid w-100 header-img" alt="Jimboy Header Image">
+            <div class="profile-text-overlay">
+                <p class="fs-5 text-primary mb-0">Welcome to my Portfolio!</p>
+                <h1 class="fw-bold display-4">Hello, I'm Jimboy</h1>
+                <p class="fs-4 text-light">Aspiring Web Developer & IT Leader</p>
+                <a href="#projects" class="btn btn-primary mt-2">View My Work</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mt-5">
+
+        <section id="about" class="mb-5 section-padding">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center mb-3">
+                    <img src="images/jimboy.jpg" class="img-fluid rounded-circle border border-primary border-4 w-75 shadow" alt="Jimboy Profile">
+                </div>
+                <div class="col-md-8">
+                    <h2 class="fw-bold mb-3 border-bottom border-secondary pb-2">About Me</h2>
+                    <p class="fs-5">As a dedicated IT student at Cavite State University - Tanza Campus, I am incredibly eager to learn and expand my knowledge in programming. My goal is to continually develop my skills, aspiring to make a significant contribution to the dynamic IT industry.</p>
+                    
+                    <div id="hobbiesSection" style="display: none;" class="mt-3 bg-secondary bg-opacity-25 p-3 rounded">
+                        <h5>Hobbies & Interests</h5>
+                        <ul>
+                            <li>Playing Online Games & Analyzing UI/UX</li>
+                            <li>Reading Stories & Tech Articles</li>
+                            <li>Playing Volleyball (Team Leadership)</li>
+                            <li>Singing</li>
+                        </ul>
+                    </div>
+                    <button id="toggleHobbiesBtn" class="btn btn-outline-info mt-2">View My Hobbies</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="mb-5 section-padding">
+            <h2 class="fw-bold mb-4 text-center">Projects & Achievements</h2>
+            <div id="carouselExampleCaptions" class="carousel slide shadow-lg rounded overflow-hidden" data-bs-ride="carousel" data-bs-interval="5000">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/achievement1.jpg" class="d-block w-100" alt="Volleyball Event">
+                        <div class="carousel-caption bg-dark bg-opacity-75 rounded p-2">
+                            <h5>1st Volleyball Game at CvSU-Tanza Foundation Day</h5>
+                            <p>Won Silver Medal</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/achievement2.jpg" class="d-block w-100" alt="Graduation Event">
+                        <div class="carousel-caption bg-dark bg-opacity-75 rounded p-2">
+                            <h5>BSIT TROJANS</h5>
+                            <p>Mens Valleyball Champion and Overall Champion </p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/achievement3.jpg" class="d-block w-100" alt="House fire survivor event">
+                        <div class="carousel-caption bg-dark bg-opacity-75 rounded p-2">
+                            <h5>Survivor of a House Fire</h5>
+                            <p>but determined to keep chasing my Goals and Dreams.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/achievement4.jpg" class="d-block w-100" alt="President's lister event">
+                        <div class="carousel-caption bg-dark bg-opacity-75 rounded p-2">
+                            <h5>President's Lister</h5>
+                            <p>with an average of 1.06</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/achievement5.jpg" class="d-block w-100" alt="1st White Beach">
+                        <div class="carousel-caption bg-dark bg-opacity-75 rounded p-2">
+                            <h5>1st White Beach</h5>
+                            <p>walk 5km to finally had my 1st White Beach Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+
+        <section id="resume" class="mb-5 section-padding bg-secondary bg-opacity-10 p-4 rounded shadow-sm border border-secondary">
+            <div class="d-flex justify-content-between align-items-center border-bottom border-secondary pb-3 mb-4">
+                <h2 class="fw-bold mb-0">Resume / CV</h2>
+                <button id="downloadCvBtn" class="btn btn-primary">Download CV</button>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <h4 class="text-info"><i class="bi bi-mortarboard-fill"></i> Education</h4>
+                    <ul class="list-group list-group-flush bg-transparent">
+                        <li class="list-group-item bg-transparent text-light border-secondary">
+                            <strong>BS Information Technology</strong><br>
+                            CvSU Tanza Campus (2024 - Present)
+                        </li>
+                        <li class="list-group-item bg-transparent text-light border-secondary">
+                            <strong>1st Year College</strong><br>
+                            ABE International Business College (2023 - 2024)
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-6 mb-4">
+                    <h4 class="text-info"><i class="bi bi-laptop"></i> Technical Skills</h4>
+                    <div class="mt-2">
+                        <span class="badge bg-primary fs-6 me-2 mb-2">HTML5</span>
+                        <span class="badge bg-primary fs-6 me-2 mb-2">CSS3</span>
+                        <span class="badge bg-warning text-dark fs-6 me-2 mb-2">JavaScript</span>
+                        <span class="badge bg-info text-dark fs-6 me-2 mb-2">Bootstrap 5</span>
+                        <span class="badge bg-secondary fs-6 me-2 mb-2">DOM Manipulation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="mb-5 section-padding">
+            <h2 class="fw-bold text-center mb-4">Get In Touch</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="d-flex justify-content-around mb-4 bg-dark p-3 rounded border border-secondary">
+                        <span>📞 09502187335</span>
+                        <span>✉️ jimboy.armayan@cvsu.edu.ph</span>
+                    </div>
+
+                    <form id="contactForm" class="bg-secondary bg-opacity-10 p-4 rounded shadow border border-secondary" novalidate>
+                        <div class="mb-3">
+                            <label for="emailInput" class="form-label">Your Email Address</label>
+                            <input type="email" class="form-control bg-dark text-light border-secondary" id="emailInput" placeholder="name@example.com">
+                            <div class="invalid-feedback" id="emailError">Please enter a valid email.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="messageInput" class="form-label">Message</label>
+                            <textarea class="form-control bg-dark text-light border-secondary" id="messageInput" rows="4" placeholder="How can I help you?"></textarea>
+                            <div class="invalid-feedback" id="messageError">Message cannot be empty.</div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                    <div id="successMessage" class="alert alert-success mt-3" style="display: none;">
+                        ✅ Message validated and sent successfully!
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-white text-center py-4 mt-5 border-top border-secondary">
+        <p class="mb-0">&copy; 2025 Jimboy Armayan | DCIT 26 Midterm Laboratory</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
